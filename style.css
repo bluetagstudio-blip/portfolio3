@@ -1,0 +1,292 @@
+.header-content {
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    max-width: 1420px;
+    justify-content: space-between;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+
+header {
+    background-color:#ffffff;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+}
+
+main {
+    padding-top: 180px;
+}
+
+header nav a{ 
+    text-decoration: none;
+    color: black;
+    font-weight:550;
+}
+
+header nav a:hover {
+    color: #8a2be2;
+}
+/* 
+.intro h2 {
+    text-align: center;
+} */
+
+.about-me-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.strong {
+    padding-top: 180px;
+    text-align: center;;
+}
+
+.intro-content {
+    align-self: flex-end;
+    padding-right: 30px;
+}
+
+main {
+    padding-left: 30px;
+}
+
+footer {
+    padding-left: 30px;
+}
+
+.strong ul {
+    list-style: none;
+    padding: 0;
+    padding-top: 3%;
+}
+
+.strong li + li {
+    margin-top: 50px;
+}
+
+
+.skill-content {
+    padding-top: 180px;
+    padding-right: 30px;
+}
+
+.skill-content h2 {
+    text-align: center;
+}
+
+.video-content {
+    width: calc(100% / 3);
+}
+
+.web-content {
+    width: calc(100% / 3);
+}
+
+.ai-content {
+    width: calc(100% / 3);
+}
+
+.skill-list {
+    padding-top: 30px;
+    display: flex;
+    text-align: center;
+}
+
+.portfolio-content {
+    padding-top: 180px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 50px;
+}
+
+
+.portfolio-skill {
+    align-items: center; /* h3とurlを並べる */
+    gap: 20px;
+    /* justify-content: center;
+    display: flex; */
+}
+
+.portfolio {
+    padding-top: 60px;
+    width: 65%;
+    display: flex;
+    gap: 4%; 
+}
+
+.portfolio-list-content {
+    width: 48%;
+}
+
+
+.portfolio + .portfolio {
+    margin-top: 50px;
+}
+
+
+
+h2 {
+    font-size:36px;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+.portfolio img {
+    margin-right: 80px;
+}
+
+.video-img-content img {
+    margin-left: 300px;
+    margin-right: 120px;
+}
+
+
+
+.contact-content {
+    padding-top: 180px;
+    text-align: center;
+    margin-bottom: 200px;
+}
+
+.contact-content h2 {
+    padding-bottom: 3%;
+}
+
+footer {
+    text-align: center;
+}
+
+
+
+
+
+/* ここから */
+
+
+html, body {
+overflow-x: hidden !important;
+width: 100% !important;
+margin: 0 !important;
+padding: 0 !important;
+}
+
+@media screen and (max-width: 480px) {
+    .header-content h1 {
+        font-size: 15px;
+    }
+
+    h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+
+    header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    display: none !important;
+    }
+    .about-me-content img {
+        width: 200px;
+        height: 200px;
+        width: 80% !important;
+    }
+        
+    .about-me-content {
+        display: block;
+    }
+    main {
+    width: 80% !important;
+    margin: 0 auto !important;
+    overflow: hidden !important;
+    }
+    
+    body {
+    /* text-align: center !important; */
+    padding-left: 50px;
+    padding-right: 50px;
+    }
+    
+    .strong {
+        margin-top: 50px;
+    display: block !important;
+    width: 90% !important;
+    padding: 0 20px !important;
+    text-align: center !important;
+    box-sizing: border-box !important;
+    }
+    
+    .strong ul {
+    padding: 0 !important;
+    list-style: none !important;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    .skill-list {
+        display:block;
+        
+    }
+
+
+
+    .video-content {
+        width: 100%;
+        text-align: center;
+}
+
+    .web-content {
+        width: 100%;
+        text-align: center;
+    }
+
+    .ai-content {
+        width: 100%;
+        text-align: center;
+    }
+
+    .portfolio {
+    display: block !important;
+    width: 100% !important; /* 80%から100%に広げる */
+    margin: 0 auto !important;
+    }
+    
+    .portfolio-list-content {
+    width: 100% !important; /* ここも広げる */
+    margin: 0 auto !important;
+    }
+    
+    .portfolio-content {
+    display: flex !important; /* flexに変更 /
+    flex-direction: column !important; / 縦並びに強制 /
+    align-items: center !important; / これで中身が真ん中に揃う */
+    text-align: center !important;
+    margin-right: 20px;
+    }
+    
+    .portfolio-content img {
+    width: 60% !important;
+    max-width: 250px !important;
+    height: auto !important;
+    margin: 0 auto 15px !important;
+    display: block !important;
+    }
+
